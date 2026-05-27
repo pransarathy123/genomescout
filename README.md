@@ -1,5 +1,7 @@
 # GenomeScout
 
+**Live App:** [Open GenomeScout](https://genomescout.streamlit.app/)
+
 GenomeScout is an accessible bioinformatics web app for DNA and FASTA sequence analysis. It allows users to paste or upload sequence data and quickly explore sequence composition, GC content, open reading frames, codon usage, motif and restriction-site matches, reverse complements, translated protein sequences, sequence comparisons, and downloadable reports.
 
 The goal of GenomeScout is to make common sequence-screening tasks easier to understand, especially for students, early researchers, and users who want a clean interface for basic bioinformatics analysis.
