@@ -134,7 +134,9 @@ st.markdown(accessibility_overrides, unsafe_allow_html=True)
 st.markdown(
     """
     <div class="brand-header">
-        <h1 class="brand-title">Genome<span>Scout</span></h1>
+        <h1 class="brand-title">
+            <span class="brand-genome">Genome</span><span class="brand-scout">Scout</span>
+        </h1>
         <div class="brand-rule"></div>
     </div>
     """,

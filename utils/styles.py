@@ -42,11 +42,14 @@ def load_custom_css():
             font-weight: 700;
             letter-spacing: -0.085em;
             margin: 0;
-            color: #f4f7f5;
         }
 
-        .brand-title span {
-            color: #68e0cf;
+        .brand-title .brand-genome {
+            color: #f4f7f5 !important;
+        }
+
+        .brand-title .brand-scout {
+            color: #68e0cf !important;
         }
 
         .brand-rule {
@@ -301,6 +304,7 @@ def load_custom_css():
 
         @media (max-width: 900px) {
             .hero-title { font-size: 2.8rem; }
+            .brand-title { font-size: 3.2rem; }
             .hero-card { padding: 26px; }
             .metric-card { margin-bottom: 12px; }
             .workflow-grid { grid-template-columns: 1fr; }
